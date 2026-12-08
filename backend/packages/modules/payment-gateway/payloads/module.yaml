@@ -1,0 +1,53 @@
+key: payment-gateway
+name: Payment Gateway
+description: "Online payment gateway module — DB-driven: Khalti, eSewa, ConnectIPS, and more can be added as gateway definitions."
+icon: credit-card
+realms:
+  - central
+  - tenant
+  - company
+component_name: null
+bundle_url: modules/payment-gateway/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: [payments:enabled]
+install_scope: company
+table_prefixes:
+  - gateway_
+  - payment_intent_
+  - payment_refund_
+  - app_module_plan_
+  - app_module_purchase_
+has_central_migrations: true
+has_tenant_migrations: true
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: company-payment-gateway-settings
+    display_name: "Payment Gateway"
+    component_name: CompanyPaymentGatewaySettings
+    icon: settings
+    realms:
+      - company
+    permission: "payment-gateway:settings:view"
+    sort_order: 130
+  - key: company-payment-gateway-payments
+    display_name: "Payments"
+    component_name: CompanyPaymentGatewayPayments
+    icon: receipt_long
+    realms:
+      - company
+    permission: "payment-gateway:payment:view"
+    sort_order: 131
+  - key: tenant-payment-gateway-purchases
+    display_name: "Module Store"
+    component_name: TenantModulePurchase
+    icon: package
+    realms:
+      - tenant
+    permission: "payment-gateway:module:purchase"
+    sort_order: 132

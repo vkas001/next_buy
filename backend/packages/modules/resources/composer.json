@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/resources-module",
+    "description": "Shared bookable/assignable units module for iBIZ v2 (resource types, hierarchical resources, time-boxed allocations).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Resources\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Resources\\ResourcesServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

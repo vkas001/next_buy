@@ -1,0 +1,3 @@
+permissions:
+  - exp_claim:view
+  - exp_claim:manage

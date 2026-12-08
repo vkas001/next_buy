@@ -1,0 +1,87 @@
+key: masters
+name: Masters
+description: Core reference data (currencies, currency settings, tax categories, payment methods, cash denominations, lookups) seeded first for every company.
+icon: database
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/masters/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - master_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: masters-core
+    display_name: "Masters"
+    component_name: MastersCore
+    icon: database
+    realms:
+      - company
+    sort_order: 0
+  - key: masters-lookup-values
+    display_name: "Lookup Values"
+    component_name: TenantMastersLookupValues
+    icon: library
+    realms:
+      - company
+    permission: "lookup_value:view"
+    sort_order: 8
+  - key: tenant-setup-currencies
+    display_name: "Currencies"
+    component_name: TenantSetupCurrencies
+    icon: banknote
+    realms:
+      - company
+    permission: "currency:view"
+    sort_order: 29
+  - key: tenant-setup-currency-settings
+    display_name: "Currency Settings"
+    component_name: TenantSetupCurrencySettings
+    icon: settings
+    realms:
+      - company
+    permission: "company:view"
+    sort_order: 32
+  - key: tenant-setup-document-sequences
+    display_name: "Document Sequences"
+    component_name: TenantSetupDocumentSequences
+    icon: settings
+    realms:
+      - company
+    permission: "document_number_sequence:view"
+    sort_order: 34
+  - key: tenant-masters-document-templates
+    display_name: "Document Templates"
+    component_name: TenantMasterDocumentTemplates
+    icon: file-text
+    realms:
+      - company
+    permission: "document_template:view"
+    sort_order: 35
+  - key: tenant-sales-payment-methods
+    display_name: "Payment Methods"
+    component_name: TenantSalesPaymentMethods
+    icon: credit-card
+    realms:
+      - company
+    permission: "payment_method:view"
+    sort_order: 53
+  - key: tenant-tax-categories
+    display_name: "Tax Categories"
+    component_name: TenantTaxCategories
+    icon: package
+    realms:
+      - company
+    permission: "tax_category:view"
+    sort_order: 120

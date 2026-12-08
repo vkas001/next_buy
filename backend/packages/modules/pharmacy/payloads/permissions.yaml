@@ -1,0 +1,15 @@
+permissions:
+  - pharm_drug:view
+  - pharm_drug:create
+  - pharm_drug:edit
+  - pharm_drug:delete
+  - pharm_batch:view
+  - pharm_batch:create
+  - pharm_batch:edit
+  - pharm_batch:delete
+  - pharm_dispense:view
+  - pharm_dispense:create
+  - pharm_dispense:dispense
+  - pharm_dispense:return
+  - pharm_report:expiry
+  - pharm_report:controlled

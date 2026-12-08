@@ -1,0 +1,7 @@
+permissions:
+  - payment-gateway:settings:view
+  - payment-gateway:settings:manage
+  - payment-gateway:payment:create
+  - payment-gateway:payment:refund
+  - payment-gateway:payment:view
+  - payment-gateway:module:purchase

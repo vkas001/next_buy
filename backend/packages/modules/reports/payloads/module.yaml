@@ -1,0 +1,151 @@
+key: reports
+name: Reports
+description: Reports module for iBIZ v2.
+icon: chart-column
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/reports/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - report_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: false
+multi_instance: false
+
+apps:
+  - key: tenant-group-reports
+    display_name: "Group Reports"
+    component_name: GroupReports
+    icon: chart-column
+    realms:
+      - tenant
+    sort_order: 25
+  - key: tenant-reports-center
+    display_name: "Reports Center"
+    component_name: TenantReportsCenter
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 80
+  - key: tenant-reports-trial-balance
+    display_name: "Trial Balance"
+    component_name: TenantReportsTrialBalance
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 81
+  - key: tenant-reports-ledger
+    display_name: "Ledger"
+    component_name: TenantReportsLedger
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 82
+  - key: tenant-reports-day-book
+    display_name: "Day Book"
+    component_name: TenantReportsDayBook
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 83
+  - key: tenant-reports-cash-book
+    display_name: "Cash Book"
+    component_name: TenantReportsCashBook
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 84
+  - key: tenant-reports-profit-loss
+    display_name: "Profit & Loss"
+    component_name: TenantReportsProfitLoss
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 85
+  - key: tenant-reports-balance-sheet
+    display_name: "Balance Sheet"
+    component_name: TenantReportsBalanceSheet
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 86
+  - key: tenant-reports-stock-summary
+    display_name: "Stock Summary"
+    component_name: TenantReportsStockSummary
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 87
+  - key: tenant-reports-stock-ledger
+    display_name: "Stock Ledger"
+    component_name: TenantReportsStockLedger
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 88
+  - key: tenant-reports-low-stock
+    display_name: "Low Stock"
+    component_name: TenantReportsLowStock
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 89
+  - key: tenant-reports-vat-summary
+    display_name: "VAT Summary"
+    component_name: TenantReportsVatSummary
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 90
+  - key: tenant-reports-sales-register
+    display_name: "Sales Register"
+    component_name: TenantReportsSalesRegister
+    icon: bar-chart
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 91
+  - key: tenant-reports-cash-flow
+    display_name: "Cash Flow"
+    component_name: TenantReportsCashFlow
+    icon: banknote
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 92
+  - key: tenant-reports-inventory-turnover
+    display_name: "Inventory Turnover"
+    component_name: TenantReportsInventoryTurnover
+    icon: repeat
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 93
+  - key: tenant-reports-demand-forecast
+    display_name: "Demand Forecast"
+    component_name: TenantReportsDemandForecast
+    icon: trending-up
+    realms:
+      - company
+    permission: "reports:view"
+    sort_order: 94

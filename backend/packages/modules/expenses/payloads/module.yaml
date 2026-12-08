@@ -1,0 +1,36 @@
+key: expenses
+name: Expenses
+description: Employee expense reimbursement and claims — claim lines, a single-level approval chain and ledger posting on approval/payout.
+icon: receipt
+category: hrm
+realms:
+  - company
+component_name: null
+bundle_url: modules/expenses/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - hrm
+  - accounting
+suggests: []
+install_scope: company
+table_prefixes:
+  - exp_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-expenses
+    display_name: "Expenses"
+    component_name: TenantExpenses
+    icon: receipt
+    realms:
+      - company
+    permission: "exp_claim:view"
+    sort_order: 159

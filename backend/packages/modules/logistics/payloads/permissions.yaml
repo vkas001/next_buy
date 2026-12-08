@@ -1,0 +1,11 @@
+permissions:
+  - log_carrier:view
+  - log_carrier:create
+  - log_carrier:edit
+  - log_carrier:delete
+  - log_shipment:view
+  - log_shipment:create
+  - log_shipment:dispatch
+  - log_shipment:event
+  - log_shipment:deliver
+  - log_shipment:cancel

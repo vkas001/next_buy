@@ -1,0 +1,32 @@
+numbering:
+  - key: purchase.bill
+    label: Purchase Bill
+    model: 'Ibiz\Modules\Purchase\Models\PurchaseBill'
+    scopes: [branch, fiscal_year]
+    default_format: '{PREFIX}-{FY_YEAR}-{NUMBER}'
+    default_padding: 5
+    reset_period: fiscal_year
+    series:
+      - { key: purchase_bill, label: Purchase Bill }
+      - { key: purchase_order, label: Purchase Order }
+      - { key: good_receipt_note, label: Goods Receipt Note }
+
+  - key: purchase.return
+    label: Purchase Return
+    model: 'Ibiz\Modules\Purchase\Models\PurchaseReturn'
+    scopes: [branch, fiscal_year]
+    default_format: 'PRET-{FY_YEAR}-{NUMBER}'
+    default_padding: 5
+    reset_period: fiscal_year
+    series:
+      - { key: purchase_return, label: Purchase Return }
+
+  - key: purchase.payment
+    label: Supplier Payment
+    model: 'Ibiz\Modules\Purchase\Models\SupplierPayment'
+    scopes: [branch, fiscal_year]
+    default_format: 'SPAY-{FY_YEAR}-{NUMBER}'
+    default_padding: 5
+    reset_period: fiscal_year
+    series:
+      - { key: supplier_payment, label: Supplier Payment }

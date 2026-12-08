@@ -1,0 +1,99 @@
+key: setup
+name: Setup
+description: Setup module for iBIZ v2.
+icon: settings
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/setup/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - branch_
+  - fiscal_
+  - company_
+  - document_number_sequence_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: false
+multi_instance: false
+
+apps:
+  - key: tenant-setup-business-setup
+    display_name: "Business Setup"
+    component_name: TenantSetupBusinessSetup
+    icon: building-2
+    realms:
+      - tenant
+    permission: "company:view"
+    sort_order: 20
+  - key: tenant-setup-companies
+    display_name: "Companies"
+    component_name: TenantSetupCompanies
+    icon: building-2
+    realms:
+      - tenant
+    permission: "company:view"
+    sort_order: 21
+  - key: tenant-company-detail
+    display_name: "Company Details"
+    component_name: TenantCompanyDetail
+    icon: building-2
+    realms:
+      - tenant
+    permission: "company:view"
+    sort_order: 22
+  - key: tenant-setup-users
+    display_name: "Users"
+    component_name: TenantSetupUsers
+    icon: users
+    realms:
+      - tenant
+    permission: "users:view"
+    sort_order: 23
+  - key: tenant-setup-setup-wizard
+    display_name: "Setup Wizard"
+    component_name: TenantSetupWizard
+    icon: settings
+    realms:
+      - tenant
+    permission: "company:view"
+    sort_order: 24
+  - key: tenant-setup-branches
+    display_name: "Branches"
+    component_name: TenantSetupBranches
+    icon: building-2
+    realms:
+      - company
+    permission: "branch:view"
+    sort_order: 30
+  - key: tenant-setup-fiscal-years
+    display_name: "Fiscal Years"
+    component_name: TenantSetupFiscalYears
+    icon: calendar
+    realms:
+      - company
+    permission: "fiscal_year:view"
+    sort_order: 31
+  - key: tenant-setup-tax-settings
+    display_name: "Tax Settings"
+    component_name: TenantSetupTaxSettings
+    icon: settings
+    realms:
+      - company
+    permission: "tax_setting:view"
+    sort_order: 33
+  - key: company-setup
+    display_name: "Company Setup"
+    component_name: TenantCompanySetup
+    icon: settings
+    realms:
+      - company
+    permission: "company:view"
+    sort_order: 29

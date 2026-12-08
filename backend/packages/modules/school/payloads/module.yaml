@@ -1,0 +1,99 @@
+key: school
+name: School
+description: "School vertical — academic years, classes, sections, subjects, students and attendance (company tier)."
+icon: school
+category: education
+realms:
+  - company
+component_name: null
+bundle_url: modules/school/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - masters
+  - accounting
+install_scope: company
+table_prefixes:
+  - school_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-school
+    display_name: "School"
+    component_name: TenantSchool
+    icon: graduation-cap
+    realms:
+      - company
+    permission: "school:student:view"
+    sort_order: 150
+  - key: tenant-school-exams
+    display_name: "School Exams"
+    component_name: TenantSchoolExams
+    icon: graduation-cap
+    realms:
+      - company
+    permission: "school:examination:view"
+    sort_order: 160
+  - key: tenant-school-fees
+    display_name: "School Fees"
+    component_name: TenantSchoolFees
+    icon: receipt
+    realms:
+      - company
+    permission: "school:fee_invoice:view"
+    sort_order: 162
+  - key: tenant-school-timetable
+    display_name: "Timetable"
+    component_name: TenantSchoolTimetable
+    icon: calendar
+    realms:
+      - company
+    permission: "school:timetable:view"
+    sort_order: 163
+  - key: tenant-school-transport
+    display_name: "Transport"
+    component_name: TenantSchoolTransport
+    icon: truck
+    realms:
+      - company
+    permission: "school:transport:view"
+    sort_order: 164
+  - key: tenant-school-hostel
+    display_name: "Hostel"
+    component_name: TenantSchoolHostel
+    icon: building-2
+    realms:
+      - company
+    permission: "school:hostel:view"
+    sort_order: 165
+  - key: tenant-school-attendance
+    display_name: "Attendance & Leave"
+    component_name: TenantSchoolAttendance
+    icon: calendar-check
+    realms:
+      - company
+    permission: "school:attendance:view"
+    sort_order: 166
+  - key: tenant-school-grades
+    display_name: "Grades & Report Cards"
+    component_name: TenantSchoolGrades
+    icon: award
+    realms:
+      - company
+    permission: "school:exam_result:view"
+    sort_order: 167
+  - key: tenant-school-admissions
+    display_name: "Admissions"
+    component_name: TenantSchoolAdmissions
+    icon: user-check
+    realms:
+      - company
+    permission: "school:admission:view"
+    sort_order: 168

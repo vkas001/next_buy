@@ -1,0 +1,11 @@
+permissions:
+  - mfg_bom:view
+  - mfg_bom:create
+  - mfg_bom:edit
+  - mfg_bom:delete
+  - mfg_production_order:view
+  - mfg_production_order:create
+  - mfg_production_order:start
+  - mfg_production_order:produce
+  - mfg_production_order:complete
+  - mfg_production_order:cancel

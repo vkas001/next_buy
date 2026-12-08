@@ -1,0 +1,13 @@
+numbering:
+  - key: accounting.voucher
+    label: Voucher
+    model: 'Ibiz\Modules\Accounting\Models\Voucher\VoucherType'
+    scopes: [branch, fiscal_year]
+    default_format: '{PREFIX}-{FY_YEAR}-{NUMBER}'
+    default_padding: 6
+    reset_period: fiscal_year
+    series:
+      - { key: journal, label: Journal Voucher }
+      - { key: payment, label: Payment Voucher }
+      - { key: receipt, label: Receipt Voucher }
+      - { key: contra, label: Contra Voucher }

@@ -1,0 +1,48 @@
+key: parties
+name: Parties
+description: Parties module for iBIZ v2.
+icon: users
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/parties/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - party_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-parties-profiles
+    display_name: "Party Profiles"
+    component_name: TenantPartiesProfiles
+    icon: users
+    realms:
+      - company
+    permission: "party_profile:view"
+    sort_order: 40
+  - key: tenant-parties-customers
+    display_name: "Customers"
+    component_name: TenantPartiesCustomers
+    icon: users
+    realms:
+      - company
+    permission: "party_profile:view"
+    sort_order: 41
+  - key: tenant-parties-suppliers
+    display_name: "Suppliers"
+    component_name: TenantPartiesSuppliers
+    icon: users
+    realms:
+      - company
+    permission: "party_profile:view"
+    sort_order: 42

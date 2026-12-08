@@ -1,0 +1,24 @@
+permissions:
+  - appointment:view
+  - appointment:create
+  - appointment:edit
+  - appointment:delete
+  - appointment:check_in
+  - appointment:complete
+  - appointment:cancel
+  - appt_department:view
+  - appt_department:create
+  - appt_department:edit
+  - appt_department:delete
+  - appt_resource:view
+  - appt_resource:create
+  - appt_resource:edit
+  - appt_resource:delete
+  - appt_slot:view
+  - appt_slot:create
+  - appt_slot:edit
+  - appt_slot:delete
+  - appt_visit_type:view
+  - appt_visit_type:create
+  - appt_visit_type:edit
+  - appt_visit_type:delete

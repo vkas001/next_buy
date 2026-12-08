@@ -1,0 +1,36 @@
+key: loyalty
+name: Loyalty
+description: Shared loyalty programme — append-only points ledger, tiers, rewards and redemptions used by retail, cafe, bar, gaming-zone and hospitality.
+icon: star
+category: crm
+realms:
+  - company
+component_name: null
+bundle_url: modules/loyalty/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - parties
+  - sales
+suggests: []
+install_scope: company
+table_prefixes:
+  - loyalty_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-loyalty
+    display_name: "Loyalty"
+    component_name: TenantLoyalty
+    icon: star
+    realms:
+      - company
+    permission: "loyalty:view"
+    sort_order: 155

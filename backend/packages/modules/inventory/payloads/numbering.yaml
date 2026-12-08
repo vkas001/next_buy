@@ -1,0 +1,20 @@
+numbering:
+  - key: inventory.stock_transaction
+    label: Stock Transaction
+    model: 'Ibiz\Modules\Inventory\Models\Stock\StockTransactionType'
+    scopes: [branch]
+    default_format: '{PREFIX}-{NUMBER}'
+    default_padding: 6
+    reset_period: never
+    series:
+      - { key: stock_transaction, label: Stock Transaction }
+
+  - key: inventory.stock_adjustment
+    label: Stock Adjustment
+    model: 'Ibiz\Modules\Inventory\Models\Stock\StockAdjustment'
+    scopes: [branch]
+    default_format: 'ADJ-{NUMBER}'
+    default_padding: 6
+    reset_period: never
+    series:
+      - { key: stock_adjustment, label: Stock Adjustment }

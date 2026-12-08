@@ -1,0 +1,35 @@
+key: manufacturing
+name: Manufacturing
+description: Manufacturing / factory vertical — bills of materials and production orders.
+icon: factory
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/manufacturing/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - inventory
+suggests: []
+install_scope: company
+table_prefixes:
+  - mfg_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-manufacturing
+    display_name: "Manufacturing"
+    component_name: TenantManufacturing
+    icon: factory
+    realms:
+      - company
+    permission: "mfg_production_order:view"
+    sort_order: 155

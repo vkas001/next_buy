@@ -1,0 +1,55 @@
+key: cafe
+name: Cafe / Restaurant
+description: Cafe / restaurant vertical (tables, orders, POS).
+icon: coffee
+category: food_beverage
+realms:
+  - company
+component_name: null
+bundle_url: modules/cafe/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - masters
+  - accounting
+  - sales
+  - inventory
+suggests:
+  - appointments
+install_scope: company
+table_prefixes:
+  - cafe_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-cafe
+    display_name: "Cafe & Restaurant"
+    component_name: TenantCafe
+    icon: coffee
+    realms:
+      - company
+    permission: "cafe_order:view"
+    sort_order: 157
+  - key: tenant-cafe-menu
+    display_name: "Cafe Menu"
+    component_name: TenantCafeMenu
+    icon: coffee
+    realms:
+      - company
+    permission: "cafe_menu:view"
+    sort_order: 158
+  - key: tenant-cafe-kds
+    display_name: "Kitchen Display"
+    component_name: TenantCafeKds
+    icon: coffee
+    realms:
+      - company
+    permission: "cafe_kds:view"
+    sort_order: 159

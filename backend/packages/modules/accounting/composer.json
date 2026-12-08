@@ -1,0 +1,29 @@
+{
+    "name": "ibiz/accounting-module",
+    "description": "Accounting module for iBIZ v2 (accounts, account groups, vouchers, TDS).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Accounting\\": "src/",
+            "Ibiz\\Modules\\Accounting\\Database\\Seeders\\": "database/seeders/",
+            "Ibiz\\Modules\\Accounting\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Accounting\\AccountingServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

@@ -1,0 +1,29 @@
+{
+    "name": "ibiz/masters-module",
+    "description": "Masters module for iBIZ v2 (core reference data: currencies, tax categories, voucher types, transaction types, payment methods, cash denominations, lookup values).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Masters\\": "src/",
+            "Ibiz\\Modules\\Masters\\Database\\Seeders\\": "database/seeders/",
+            "Ibiz\\Modules\\Masters\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Masters\\MastersServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

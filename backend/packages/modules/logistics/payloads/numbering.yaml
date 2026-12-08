@@ -1,0 +1,11 @@
+numbering:
+  - key: logistics.shipment
+    label: Shipment
+    module_key: logistics
+    scopes: []
+    required: false
+    default_format: 'SHP{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series: []

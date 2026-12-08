@@ -1,0 +1,67 @@
+key: hrm
+name: HRM
+description: "Human Resource Management - employee register, shifts and rosters, attendance, leave and payroll for a company."
+icon: users
+realms:
+  - company
+component_name: null
+bundle_url: modules/hrm/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+# Module-level subscription gate. Area feature codes (hrm:attendance,
+# hrm:leave, hrm:payroll) are declared for per-area gating as those areas
+# ship; the module itself activates with hrm:basic (people/master data).
+required_features:
+  - hrm:basic
+install_scope: company
+table_prefixes:
+  - hrm_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-hrm-employees
+    display_name: "Employees"
+    component_name: TenantHrmEmployees
+    icon: users
+    realms:
+      - company
+    permission: "hrm:employee:view"
+    sort_order: 145
+  - key: tenant-hrm-departments
+    display_name: "Departments"
+    component_name: TenantHrmDepartments
+    icon: building-2
+    realms:
+      - company
+    permission: "hrm:department:view"
+    sort_order: 146
+  - key: tenant-hrm-cost-centres
+    display_name: "Cost Centres"
+    component_name: TenantHrmCostCentres
+    icon: coins
+    realms:
+      - company
+    permission: "hrm:cost_centre:view"
+    sort_order: 147
+  - key: tenant-hrm-org-chart
+    display_name: "Org Chart"
+    component_name: TenantHrmOrgChart
+    icon: network
+    realms:
+      - company
+    permission: "hrm:org_chart:view"
+    sort_order: 148
+  - key: tenant-hrm-analytics
+    display_name: "HR Analytics"
+    component_name: TenantHrmAnalytics
+    icon: chart-column
+    realms:
+      - company
+    permission: "hrm:analytics:view"
+    sort_order: 149

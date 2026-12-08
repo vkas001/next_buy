@@ -1,0 +1,100 @@
+key: purchase
+name: Purchase
+description: Purchase module for iBIZ v2 (purchase types, orders, GRN, bills, supplier payments, returns / debit notes).
+icon: truck
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/purchase/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+install_scope: company
+table_prefixes:
+  - purchase_
+  - supplier_payment_
+  - good_receipt_
+has_central_migrations: false
+has_tenant_migrations: false
+# Company-tier migrations + models + seeders all live inside this module
+# (database/migrations/company, src/Models, database/seeders).
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-purchase-dashboard
+    display_name: "Purchase"
+    component_name: TenantPurchaseDashboard
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_order:view"
+    sort_order: 45
+  - key: tenant-purchase-types
+    display_name: "Purchase Types"
+    component_name: TenantPurchaseTypes
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_type:view"
+    sort_order: 46
+  - key: tenant-purchase-orders
+    display_name: "Purchase Orders"
+    component_name: TenantPurchaseOrders
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_order:view"
+    sort_order: 47
+  - key: tenant-purchase-good-receipts
+    display_name: "Goods Received"
+    component_name: TenantPurchaseGoodReceipts
+    icon: truck
+    realms:
+      - company
+    permission: "good_receipt_note:view"
+    sort_order: 48
+  - key: tenant-purchase-bills
+    display_name: "Purchase Bills"
+    component_name: TenantPurchaseBills
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_bill:view"
+    sort_order: 49
+  - key: tenant-purchase-payments
+    display_name: "Supplier Payments"
+    component_name: TenantPurchasePayments
+    icon: credit-card
+    realms:
+      - company
+    permission: "supplier_payment:view"
+    sort_order: 57
+  - key: tenant-purchase-returns
+    display_name: "Purchase Returns"
+    component_name: TenantPurchaseReturns
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_return:view"
+    sort_order: 58
+  - key: tenant-purchase-proposals
+    display_name: "Reorder Proposals"
+    component_name: TenantPurchaseProposals
+    icon: truck
+    realms:
+      - company
+    permission: "purchase_proposal:view"
+    sort_order: 59
+  - key: tenant-purchase-vendor-performance
+    display_name: "Vendor Performance"
+    component_name: TenantVendorPerformance
+    icon: truck
+    realms:
+      - company
+    permission: "vendor_performance:view"
+    sort_order: 60

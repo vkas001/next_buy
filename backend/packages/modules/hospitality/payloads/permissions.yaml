@@ -1,0 +1,18 @@
+permissions:
+  - hotel_room_type:view
+  - hotel_room_type:create
+  - hotel_room_type:edit
+  - hotel_room_type:delete
+  - hotel_room:view
+  - hotel_room:create
+  - hotel_room:edit
+  - hotel_room:delete
+  - hotel_rate_plan:view
+  - hotel_rate_plan:create
+  - hotel_rate_plan:edit
+  - hotel_rate_plan:delete
+  - hotel_folio:view
+  - hotel_folio:create
+  - hotel_folio:add_line
+  - hotel_folio:close
+  - hotel_folio:post_invoice

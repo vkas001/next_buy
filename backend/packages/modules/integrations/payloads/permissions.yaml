@@ -1,0 +1,13 @@
+permissions:
+  - integration:definition:view
+  - integration:definition:manage
+  - integration:device:view
+  - integration:device:manage
+  - integration:device:command
+  - integration:device:rotate_key
+  - integration:device:sync
+  - integration:credential:view
+  - integration:credential:manage
+  - integration:biometric:view
+  - integration:biometric:manage
+  - integration:log:view

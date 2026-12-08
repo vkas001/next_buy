@@ -1,0 +1,17 @@
+numbering:
+  - key: appointments.appointment
+    label: Appointment
+    module_key: appointments
+    scopes: []
+    required: false
+    default_format: 'A{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series:
+      - { key: hospital, label: Hospital Appointment }
+      - { key: hospitality, label: Reservation }
+      - { key: consultancy, label: Consultation }
+      - { key: cafe, label: Table Booking }
+      - { key: bar, label: Table Reservation }
+      - { key: gaming_zone, label: Slot Booking }

@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/payment-gateway-module",
+    "description": "Payment gateway module for iBIZ v2 — DB-driven multi-gateway integration (Khalti, eSewa, ConnectIPS, and more).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\PaymentGateway\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\PaymentGateway\\PaymentGatewayServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

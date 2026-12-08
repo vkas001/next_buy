@@ -1,0 +1,6 @@
+permissions:
+  - gc_card:view
+  - gc_card:create
+  - gc_card:reload
+  - gc_card:redeem
+  - gc_card:expire

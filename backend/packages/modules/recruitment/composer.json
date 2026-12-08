@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/recruitment-module",
+    "description": "Recruitment / Applicant Tracking System (ATS) module for iBIZ v2 (requisitions, postings, applicants, interviews, offers).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Recruitment\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Recruitment\\RecruitmentServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

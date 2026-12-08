@@ -1,0 +1,14 @@
+permissions:
+  - gz_station:view
+  - gz_station:create
+  - gz_station:edit
+  - gz_station:delete
+  - gz_member:view
+  - gz_member:create
+  - gz_member:edit
+  - gz_member:delete
+  - gz_member:topup
+  - gz_session:view
+  - gz_session:start
+  - gz_session:end
+  - gz_session:cancel

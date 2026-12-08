@@ -1,0 +1,3 @@
+permissions:
+  - loyalty:view
+  - loyalty:manage

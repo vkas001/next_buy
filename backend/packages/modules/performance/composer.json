@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/performance-module",
+    "description": "Performance Management (PMS) module for iBIZ v2 (goals/OKR, review cycles, 360 reviews, feedback/PIP, appraisal-increment matrix).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Performance\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Performance\\PerformanceServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

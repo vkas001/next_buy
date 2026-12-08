@@ -1,0 +1,14 @@
+permissions:
+  - notification:view
+  - notification:manage
+  - notification_setting:view
+  - notification_setting:manage
+  - notification_sms_setting:view
+  - notification_sms_setting:manage
+  - notification_push_setting:view
+  - notification_push_setting:manage
+  - notification_webhook_setting:view
+  - notification_webhook_setting:manage
+  - notification_smtp_setting:view
+  - notification_smtp_setting:manage
+  - device_token:manage

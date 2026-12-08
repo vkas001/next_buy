@@ -1,0 +1,20 @@
+numbering:
+  - key: cafe.order
+    label: Cafe Order
+    module_key: cafe
+    scopes: []
+    required: false
+    default_format: 'CO{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+
+  - key: cafe.ticket
+    label: Cafe KOT
+    module_key: cafe
+    scopes: []
+    required: false
+    default_format: 'KOT{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true

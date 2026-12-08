@@ -1,0 +1,34 @@
+key: notifications
+name: Notifications
+description: Notifications & delivery provider framework (in-app, email, push).
+icon: bell
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/notifications/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+requires: []
+suggests: []
+install_scope: company
+table_prefixes:
+  - ntf_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-notifications
+    display_name: "Notifications"
+    component_name: TenantNotifications
+    icon: bell
+    realms:
+      - company
+    permission: "notification:view"
+    sort_order: 141

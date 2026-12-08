@@ -1,0 +1,28 @@
+permissions:
+  # Job requisitions (approval workflow).
+  - recruitment:requisition:view
+  - recruitment:requisition:create
+  - recruitment:requisition:edit
+  - recruitment:requisition:delete
+  - recruitment:requisition:approve
+  # Job postings (careers page / external boards).
+  - recruitment:posting:view
+  - recruitment:posting:create
+  - recruitment:posting:edit
+  - recruitment:posting:delete
+  # Applicants (pipeline / Kanban).
+  - recruitment:applicant:view
+  - recruitment:applicant:create
+  - recruitment:applicant:edit
+  - recruitment:applicant:delete
+  - recruitment:applicant:hire
+  # Interviews (scorecards).
+  - recruitment:interview:view
+  - recruitment:interview:create
+  - recruitment:interview:edit
+  - recruitment:interview:delete
+  # Offers.
+  - recruitment:offer:view
+  - recruitment:offer:create
+  - recruitment:offer:edit
+  - recruitment:offer:delete

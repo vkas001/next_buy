@@ -1,0 +1,24 @@
+permissions:
+  - account:view
+  - account:create
+  - account:edit
+  - account:delete
+  - account_group:view
+  - account_group:create
+  - account_group:edit
+  - account_group:delete
+  - voucher:view
+  - voucher:create
+  - voucher:edit
+  - voucher:delete
+  - voucher_type:view
+  - voucher_type:create
+  - voucher_type:edit
+  - voucher_type:delete
+  - tds_entry:view
+  - tds_entry:create
+  - tds_entry:update
+  - tds_entry:delete
+  - bank_reconciliation:view
+  - bank_reconciliation:create
+  - bank_reconciliation:match

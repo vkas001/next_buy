@@ -1,0 +1,39 @@
+key: hospitality
+name: Hospitality
+description: Hotel front-office — room types, rooms, rate plans and guest folios.
+icon: bed
+category: hospitality
+realms:
+  - company
+component_name: null
+bundle_url: modules/hospitality/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+# Reservations come from the shared appointments capability (soft reference
+# only) and numbering/masters are reused when available — neither is a hard
+# install dependency.
+requires: []
+suggests:
+  - appointments
+  - masters
+install_scope: company
+table_prefixes:
+  - hotel_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-hospitality
+    display_name: "Hospitality"
+    component_name: TenantHospitality
+    icon: hotel
+    realms:
+      - company
+    permission: "hotel_room:view"
+    sort_order: 152

@@ -1,0 +1,54 @@
+numbering:
+  - key: sales.invoice
+    label: Sales Invoice
+    model: 'Ibiz\Modules\Sales\Models\SalesDocument'
+    scopes: [branch, terminal, fiscal_year]
+    # Manual (non-POS) sales documents have no terminal, and terminal_id is only
+    # populated from a POS session. Requiring it made every `POST /sales-documents`
+    # fail with "The [sales.invoice] sequence requires a terminal_id."
+    # Non-required types fall back to the next-most-specific scope, so POS receipts
+    # still get a terminal-specific sequence when a terminal is present.
+    required: false
+    default_format: '{BRANCH_CODE}-{TERMINAL_CODE}-{FY_CODE}-{NUMBER}'
+    default_padding: 4
+    reset_period: fiscal_year
+    series:
+      - { key: tax_invoice, label: Tax Invoice }
+      - { key: abbreviated_invoice, label: Abbreviated Tax Invoice }
+      - { key: pos_receipt, label: POS Receipt }
+      - { key: credit_note, label: Credit Note }
+      - { key: debit_note, label: Debit Note }
+      - { key: quotation, label: Quotation }
+      - { key: sales_order, label: Sales Order }
+
+  - key: sales.pos_session
+    label: POS Terminal Session
+    model: 'App\Models\Tenant\Terminal\TerminalSession'
+    scopes: [branch, terminal, fiscal_year]
+    required: false
+    default_format: 'SESS-{FY_CODE}-{NUMBER}'
+    default_padding: 5
+    reset_period: fiscal_year
+    series:
+      - { key: pos_session, label: POS Session }
+
+  - key: sales.payment
+    label: Sales Payment
+    model: 'Ibiz\Modules\Sales\Models\SalesPayment'
+    scopes: [branch, terminal, fiscal_year]
+    default_format: 'RCPT-{BRANCH_CODE}-{FY_CODE}-{NUMBER}'
+    default_padding: 4
+    reset_period: fiscal_year
+    series:
+      - { key: receipt, label: Receipt }
+
+  - key: sales.hold
+    label: Held / Layaway Cart
+    model: 'Ibiz\Modules\Sales\Models\SalesDocumentHold'
+    scopes: [branch, fiscal_year]
+    required: false
+    default_format: 'HOLD-{FY_CODE}-{NUMBER}'
+    default_padding: 5
+    reset_period: fiscal_year
+    series:
+      - { key: hold, label: Held Cart }

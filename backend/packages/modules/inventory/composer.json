@@ -1,0 +1,30 @@
+{
+    "name": "ibiz/inventory-module",
+    "description": "Inventory module for iBIZ v2 (items, variants, prices, stock, opening stock).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Inventory\\": "src/",
+            "Ibiz\\Modules\\Inventory\\Database\\Seeders\\": "database/seeders/",
+            "Ibiz\\Modules\\Inventory\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Inventory\\InventoryServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+

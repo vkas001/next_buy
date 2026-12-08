@@ -1,0 +1,11 @@
+numbering:
+  - key: manufacturing.production_order
+    label: Production Order
+    module_key: manufacturing
+    scopes: []
+    required: false
+    default_format: 'MO{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series: []

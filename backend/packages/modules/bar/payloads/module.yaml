@@ -1,0 +1,37 @@
+key: bar
+name: Bar
+description: Bar vertical (areas/tables, tabs, POS orders).
+icon: martini
+category: food_beverage
+realms:
+  - company
+component_name: null
+bundle_url: modules/bar/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - masters
+suggests:
+  - appointments
+  - sales
+install_scope: company
+table_prefixes:
+  - bar_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-bar
+    display_name: "Bar"
+    component_name: TenantBar
+    icon: beer
+    realms:
+      - company
+    permission: "bar_order:view"
+    sort_order: 156

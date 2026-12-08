@@ -1,0 +1,29 @@
+{
+    "name": "ibiz/purchase-module",
+    "description": "Purchase module for iBIZ v2 (purchase types, purchase orders, GRN, purchase bills, supplier payments, purchase returns / debit notes).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Purchase\\": "src/",
+            "Ibiz\\Modules\\Purchase\\Database\\Seeders\\": "database/seeders/",
+            "Ibiz\\Modules\\Purchase\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Purchase\\PurchaseServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

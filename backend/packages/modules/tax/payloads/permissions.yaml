@@ -1,0 +1,23 @@
+permissions:
+  - tax_category:view
+  - tax_category:create
+  - tax_category:edit
+  - tax_category:delete
+  - tax_rate_change:view
+  - tax_rate_change:create
+  - local_tax:view
+  - local_tax:create
+  - local_tax:edit
+  - local_tax:delete
+  - tax_return_period:view
+  - tax_return_period:create
+  - tax_return_period:edit
+  - tax_return_period:delete
+  - tds_category:view
+  - tds_category:create
+  - tds_category:edit
+  - tds_category:delete
+  - tds_entry:view
+  - tds_entry:create
+  - tds_entry:edit
+  - tds_entry:delete
