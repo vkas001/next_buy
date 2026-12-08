@@ -1,0 +1,11 @@
+numbering:
+  - key: hospital.lab_order
+    label: Lab Order
+    module_key: hospital
+    scopes: []
+    required: false
+    default_format: 'LAB{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series: []

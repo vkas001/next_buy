@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/commissions-module",
+    "description": "Retail staff commissions module for iBIZ v2 (rules, projected commission entries, per-seller metrics).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Commissions\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Commissions\\CommissionsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

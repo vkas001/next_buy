@@ -1,0 +1,44 @@
+key: hospital
+name: Hospital
+description: Hospital vertical — patients, practitioners, encounters and prescriptions.
+icon: hospital
+category: healthcare
+realms:
+  - company
+component_name: null
+bundle_url: modules/hospital/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - masters
+suggests:
+  - appointments
+install_scope: company
+table_prefixes:
+  - hosp_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-hospital
+    display_name: "Hospital"
+    component_name: TenantHospital
+    icon: stethoscope
+    realms:
+      - company
+    permission: "hosp_patient:view"
+    sort_order: 151
+  - key: tenant-hospital-lab
+    display_name: "Laboratory"
+    component_name: TenantHospitalLab
+    icon: stethoscope
+    realms:
+      - company
+    permission: "hosp_lab_order:view"
+    sort_order: 161

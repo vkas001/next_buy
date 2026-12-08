@@ -1,0 +1,39 @@
+permissions:
+  # Courses (catalogue).
+  - learning:course:view
+  - learning:course:create
+  - learning:course:edit
+  - learning:course:delete
+  # Course modules (curriculum sections).
+  - learning:module:view
+  - learning:module:create
+  - learning:module:edit
+  - learning:module:delete
+  # Lessons.
+  - learning:lesson:view
+  - learning:lesson:create
+  - learning:lesson:edit
+  - learning:lesson:delete
+  # Enrollments (employee progress/completion).
+  - learning:enrollment:view
+  - learning:enrollment:create
+  - learning:enrollment:edit
+  - learning:enrollment:delete
+  - learning:enrollment:progress
+  # Skill matrix (employee x skill x level).
+  - learning:skill:view
+  - learning:skill:create
+  - learning:skill:edit
+  - learning:skill:delete
+  # Certifications (+ renewal).
+  - learning:certification:view
+  - learning:certification:create
+  - learning:certification:edit
+  - learning:certification:delete
+  - learning:certification:renew
+  # Assessments (quiz + score, auto-certificate on pass).
+  - learning:assessment:view
+  - learning:assessment:create
+  - learning:assessment:edit
+  - learning:assessment:delete
+  - learning:assessment:result

@@ -1,0 +1,66 @@
+key: billing
+name: Billing
+description: Billing module for iBIZ v2.
+icon: percent
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/billing/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - bill_sundry_
+  - discount_
+  - purchase_type_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-billing-sundries
+    display_name: "Bill Sundries"
+    component_name: TenantBillingBillSundries
+    icon: percent
+    realms:
+      - company
+    permission: "bill_sundry:view"
+    sort_order: 110
+  - key: tenant-billing-sundry-lines
+    display_name: "Bill Sundry Lines"
+    component_name: TenantBillingBillSundryLines
+    icon: percent
+    realms:
+      - company
+    permission: "bill_sundry:view"
+    sort_order: 111
+  - key: tenant-billing-discount-structures
+    display_name: "Discount Structures"
+    component_name: TenantBillingDiscountStructures
+    icon: percent
+    realms:
+      - company
+    permission: "discount_structure:view"
+    sort_order: 112
+  - key: tenant-billing-discount-rules
+    display_name: "Discount Rules"
+    component_name: TenantBillingDiscountRules
+    icon: percent
+    realms:
+      - company
+    permission: "discount_structure:view"
+    sort_order: 113
+  - key: tenant-billing-purchase-types
+    display_name: "Purchase Types"
+    component_name: TenantBillingPurchaseTypes
+    icon: percent
+    realms:
+      - company
+    permission: "purchase_type:view"
+    sort_order: 114

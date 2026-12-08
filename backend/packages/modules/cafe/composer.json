@@ -1,0 +1,28 @@
+{
+    "name": "ibiz/cafe-module",
+    "description": "Cafe / restaurant vertical (tables, orders) module for iBIZ v2.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev",
+        "ibiz/masters-module": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Cafe\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Cafe\\CafeServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

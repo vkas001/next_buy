@@ -1,0 +1,21 @@
+numbering:
+  - key: school.fee_invoice
+    label: Fee Invoice
+    module_key: school
+    scopes: []
+    required: false
+    default_format: 'FEEINV{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series: []
+  - key: school.fee_receipt
+    label: Fee Receipt
+    module_key: school
+    scopes: []
+    required: false
+    default_format: 'FEERCP{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true
+    series: []

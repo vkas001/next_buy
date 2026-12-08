@@ -1,0 +1,6 @@
+permissions:
+  - party_profile:view
+  - party_profile:create
+  - party_profile:edit
+  - party_profile:delete
+

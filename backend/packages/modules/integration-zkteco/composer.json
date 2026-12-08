@@ -1,0 +1,28 @@
+{
+    "name": "ibiz/integration-zkteco-module",
+    "description": "ZKTeco PUSH (iclock) attendance-device provider for the iBIZ integrations framework.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev",
+        "ibiz/integrations-module": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\IntegrationZkteco\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\IntegrationZkteco\\IntegrationZktecoServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

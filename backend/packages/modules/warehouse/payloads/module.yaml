@@ -1,0 +1,35 @@
+key: warehouse
+name: Warehouse
+description: Warehouse operations — hierarchical locations, directed putaway, wave/batch/zone picking, cross-docking and ABC cycle counting over the inventory ledger.
+icon: warehouse
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/warehouse/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - inventory
+suggests: []
+install_scope: company
+table_prefixes:
+  - wh_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-warehouse
+    display_name: "Warehouse"
+    component_name: TenantWarehouse
+    icon: warehouse
+    realms:
+      - company
+    permission: "wh_location:view"
+    sort_order: 73

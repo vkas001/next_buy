@@ -1,0 +1,19 @@
+{
+    "name": "ibiz/contracts",
+    "description": "Shared cross-module contracts for iBIZ v2: DTOs, domain events, and interfaces that modules implement and the shell dispatches (Plan 8.4).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Contracts\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

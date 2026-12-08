@@ -1,0 +1,21 @@
+permissions:
+  - cafe_table:view
+  - cafe_table:create
+  - cafe_table:edit
+  - cafe_table:delete
+  - cafe_order:view
+  - cafe_order:create
+  - cafe_order:edit
+  - cafe_order:delete
+  - cafe_order:complete
+  - cafe_order_line:view
+  - cafe_order_line:create
+  - cafe_order_line:delete
+  - cafe_menu:view
+  - cafe_menu:manage
+  - cafe_station:view
+  - cafe_station:manage
+  - cafe_recipe:view
+  - cafe_recipe:manage
+  - cafe_kds:view
+  - cafe_kds:manage

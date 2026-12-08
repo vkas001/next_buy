@@ -1,0 +1,155 @@
+key: inventory
+name: Inventory
+description: Manage items, variants, units, brands, price tiers and opening stock.
+icon: boxes
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/inventory/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - item_
+  - brand_
+  - price_
+  - stock_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-inventory-dashboard
+    display_name: "Inventory"
+    component_name: TenantInventoryDashboard
+    icon: boxes
+    realms:
+      - company
+    permission: "item:view"
+    sort_order: 58
+  - key: tenant-inventory-transaction-types
+    display_name: "Transaction Types"
+    component_name: TenantInventoryTransactionTypes
+    icon: list-tree
+    realms:
+      - company
+    permission: "transaction_type:view"
+    sort_order: 59
+  - key: tenant-inventory-items
+    display_name: "Items"
+    component_name: TenantInventoryItems
+    icon: boxes
+    realms:
+      - company
+    permission: "item:view"
+    sort_order: 60
+  - key: tenant-inventory-item-detail
+    display_name: "Item Details"
+    component_name: TenantInventoryItemDetail
+    icon: boxes
+    realms:
+      - company
+    permission: "item:view"
+    sort_order: 60
+  - key: tenant-inventory-item-groups
+    display_name: "Item Groups"
+    component_name: TenantInventoryItemGroups
+    icon: boxes
+    realms:
+      - company
+    permission: "item_group:view"
+    sort_order: 61
+  - key: tenant-inventory-brands
+    display_name: "Brands"
+    component_name: TenantInventoryBrands
+    icon: boxes
+    realms:
+      - company
+    permission: "brand:view"
+    sort_order: 62
+  - key: tenant-inventory-units
+    display_name: "Units"
+    component_name: TenantInventoryUnits
+    icon: boxes
+    realms:
+      - company
+    permission: "item_unit:view"
+    sort_order: 63
+  - key: tenant-inventory-item-types
+    display_name: "Item Types"
+    component_name: TenantInventoryItemTypes
+    icon: boxes
+    realms:
+      - company
+    permission: "item_type:view"
+    sort_order: 64
+  - key: tenant-inventory-price-tiers
+    display_name: "Price Tiers"
+    component_name: TenantInventoryPriceTiers
+    icon: boxes
+    realms:
+      - company
+    permission: "price_tier:view"
+    sort_order: 65
+  - key: tenant-inventory-price-lists
+    display_name: "Price Lists"
+    component_name: TenantInventoryPriceLists
+    icon: boxes
+    realms:
+      - company
+    permission: "price_list:view"
+    sort_order: 66
+  - key: tenant-inventory-item-prices
+    display_name: "Item Prices"
+    component_name: TenantInventoryItemPrices
+    icon: boxes
+    realms:
+      - company
+    permission: "item_price:view"
+    sort_order: 67
+  - key: tenant-inventory-opening-stock
+    display_name: "Opening Stock"
+    component_name: TenantInventoryOpeningStock
+    icon: boxes
+    realms:
+      - company
+    permission: "opening_stock:view"
+    sort_order: 68
+  - key: tenant-inventory-stock-masters
+    display_name: "Stock Masters"
+    component_name: TenantInventoryStockMasters
+    icon: boxes
+    realms:
+      - company
+    permission: "stock_master:view"
+    sort_order: 69
+  - key: tenant-inventory-stock-movements
+    display_name: "Stock Movements"
+    component_name: TenantInventoryStockMovements
+    icon: boxes
+    realms:
+      - company
+    permission: "stock_transaction:view"
+    sort_order: 70
+  - key: tenant-inventory-stock-transfers
+    display_name: "Stock Transfers"
+    component_name: TenantInventoryStockTransfers
+    icon: boxes
+    realms:
+      - company
+    permission: "stock_transfer:view"
+    sort_order: 71
+  - key: tenant-inventory-stock-adjustments
+    display_name: "Stock Adjustments"
+    component_name: TenantInventoryStockAdjustments
+    icon: boxes
+    realms:
+      - company
+    permission: "stock_adjustment:view"
+    sort_order: 72

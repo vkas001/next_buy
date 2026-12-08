@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/learning-module",
+    "description": "Learning & Development (LMS) module for iBIZ v2 (courses, enrollments, skills, certifications, assessments).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Learning\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Learning\\LearningServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

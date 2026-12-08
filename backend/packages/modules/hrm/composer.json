@@ -1,0 +1,28 @@
+{
+    "name": "ibiz/hrm-module",
+    "description": "Human Resource Management module for iBIZ v2 — people, time, leave and payroll for a company.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Hrm\\": "src/",
+            "Ibiz\\Modules\\Hrm\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Hrm\\HrmServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/integrations-module",
+    "description": "Device & attendance integration framework for iBIZ v2 — DB-driven providers, a per-company device registry, signed ingest, commands and biometrics.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\Integrations\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\Integrations\\IntegrationsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

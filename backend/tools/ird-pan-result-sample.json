@@ -1,0 +1,45 @@
+{
+  "httpStatus": 200,
+  "body": {
+    "message": "",
+    "code": 1,
+    "data": {
+      "panRegistrationDetail": [
+        {
+          "pan": 100000001,
+          "acctType": 30,
+          "registrationDate": "2066.05.08",
+          "filing_Period": "Y",
+          "accountStatus": "A"
+        }
+      ],
+      "businessDetail": [],
+      "panDetails": [
+        {
+          "pan": "100000001",
+          "trade_Name_Nep": "डा. रामवरण यादव",
+          "trade_Name_Eng": "Dr.  Ram Baran Yadav",
+          "ward_No": "4",
+          "street_Name": "सपही",
+          "vdc_Town": "लक्ष्मिनिया, गाउंपालिका",
+          "telephone": "5527021",
+          "mobile": "9851023614",
+          "eff_Reg_Date": "2066.05.08",
+          "acctType": "30",
+          "office_Name": "आन्तरिक राजस्व कार्यालय टंगाल",
+          "account_Status": "A",
+          "ird_Office": null,
+          "unfiled_Returns": null,
+          "is_Personal": "Y"
+        }
+      ],
+      "panTaxClearance": [
+        {
+          "fiscal_Year": null,
+          "return_Verified_Date": null,
+          "exists_Yn": "N"
+        }
+      ]
+    }
+  }
+}

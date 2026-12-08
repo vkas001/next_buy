@@ -1,0 +1,171 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": [
+        "laravel",
+        "framework"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "anuzpandey/laravel-nepali-date": "^3.3",
+        "dedoc/scramble": "*",
+        "ibiz/accounting-module": "@dev",
+        "ibiz/appointments-module": "@dev",
+        "ibiz/bar-module": "@dev",
+        "ibiz/billing-module": "@dev",
+        "ibiz/cafe-module": "@dev",
+        "ibiz/commissions-module": "@dev",
+        "ibiz/contracts": "@dev",
+        "ibiz/expenses-module": "@dev",
+        "ibiz/gaming-zone-module": "@dev",
+        "ibiz/gift-cards-module": "@dev",
+        "ibiz/hospital-module": "@dev",
+        "ibiz/hospitality-module": "@dev",
+        "ibiz/hrm-module": "@dev",
+        "ibiz/integration-zkteco-module": "@dev",
+        "ibiz/integrations-module": "@dev",
+        "ibiz/inventory-module": "@dev",
+        "ibiz/kds-module": "@dev",
+        "ibiz/learning-module": "@dev",
+        "ibiz/logistics-module": "@dev",
+        "ibiz/loyalty-module": "@dev",
+        "ibiz/manufacturing-module": "@dev",
+        "ibiz/masters-module": "@dev",
+        "ibiz/notifications-module": "@dev",
+        "ibiz/parties-module": "@dev",
+        "ibiz/payment-gateway-module": "@dev",
+        "ibiz/performance-module": "@dev",
+        "ibiz/pharmacy-module": "@dev",
+        "ibiz/purchase-module": "@dev",
+        "ibiz/recruitment-module": "@dev",
+        "ibiz/reports-module": "@dev",
+        "ibiz/resources-module": "@dev",
+        "ibiz/sales-module": "@dev",
+        "ibiz/school-module": "@dev",
+        "ibiz/setup-module": "@dev",
+        "ibiz/tax-module": "@dev",
+        "ibiz/warehouse-module": "@dev",
+        "ibiz/website-module": "@dev",
+        "laravel/framework": "^13.24",
+        "laravel/passport": "^13.7",
+        "laravel/reverb": "*",
+        "laravel/socialite": "^5.29",
+        "laravel/tinker": "^3.0",
+        "phpoffice/phpspreadsheet": "^5.9",
+        "socialiteproviders/apple": "^5.10",
+        "spatie/browsershot": "^5.4",
+        "spatie/laravel-medialibrary": "^11.23",
+        "spatie/laravel-permission": "^6.23",
+        "stancl/tenancy": "^3.10",
+        "symfony/yaml": "^8.1"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/boost": "^2.2",
+        "laravel/pail": "^1.2.5",
+        "laravel/pao": "^1.0.6",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpstan/phpstan": "^2.2",
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "packages/modules/*",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "packages/contracts",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force",
+            "@php artisan passport:install --force",
+            "npm install --ignore-scripts",
+            "npm run build"
+        ],
+        "fresh": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan db:drop-ibiz --force",
+            "@php artisan migrate:fresh --seed",
+            "@php artisan seed:test-environment --force",
+            "@php artisan passport:client --personal --name=IBiz --provider=users --no-interaction",
+            "@php artisan passport:keys --force",
+            "@php artisan config:clear",
+            "@php artisan route:clear",
+            "@php artisan cache:clear",
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "npx concurrently -c \"#93c5fd,#c4b5fd,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"npm run dev\" --names='server,queue,vite'"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force",
+            "@php artisan boost:update --ansi"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

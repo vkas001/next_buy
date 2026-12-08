@@ -1,0 +1,13 @@
+permissions:
+  - bill_sundry:create
+  - bill_sundry:view
+  - bill_sundry:edit
+  - bill_sundry:delete
+  - bill_sundry_type:create
+  - bill_sundry_type:view
+  - bill_sundry_type:edit
+  - bill_sundry_type:delete
+  - discount_structure:create
+  - discount_structure:view
+  - discount_structure:edit
+  - discount_structure:delete

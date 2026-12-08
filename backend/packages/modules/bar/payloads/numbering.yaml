@@ -1,0 +1,10 @@
+numbering:
+  - key: bar.order
+    label: Bar Order
+    module_key: bar
+    scopes: []
+    required: false
+    default_format: 'BO{YY}{MM}{DD}{NUMBER}'
+    default_padding: 4
+    reset_period: none
+    is_active: true

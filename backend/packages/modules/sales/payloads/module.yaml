@@ -1,0 +1,74 @@
+key: sales
+name: Sales
+description: Sales module for iBIZ v2.
+icon: shopping-cart
+category: operations
+realms:
+  - company
+component_name: null
+bundle_url: modules/sales/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - sales_
+  - payment_
+  - cash_denomination_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-sales-dashboard
+    display_name: "Sales"
+    component_name: TenantSalesDashboard
+    icon: shopping-cart
+    realms:
+      - company
+    permission: "sales_document:view"
+    sort_order: 49
+  - key: tenant-sales-vouchers
+    display_name: "Sales Vouchers"
+    component_name: TenantSalesVouchers
+    icon: receipt
+    realms:
+      - company
+    permission: "sales_document:view"
+    sort_order: 50
+  - key: tenant-sales-sale-types
+    display_name: "Sale Types"
+    component_name: TenantSalesSaleTypes
+    icon: shapes
+    realms:
+      - company
+    permission: "sales_document_type:view"
+    sort_order: 51
+  - key: tenant-sales-returns
+    display_name: "Sales Returns"
+    component_name: TenantSalesReturns
+    icon: undo-2
+    realms:
+      - company
+    permission: "sales_document:view"
+    sort_order: 52
+  - key: tenant-sales-payment-collection
+    display_name: "Payment Collection"
+    component_name: TenantSalesPaymentCollection
+    icon: dollar-sign
+    realms:
+      - company
+    permission: "sales_document:view"
+    sort_order: 55
+  - key: tenant-sales-pos
+    display_name: "POS"
+    component_name: TenantSalesPOS
+    icon: store
+    realms:
+      - company
+    permission: "sales_terminal:view"
+    sort_order: 56

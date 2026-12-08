@@ -1,0 +1,59 @@
+key: accounting
+name: Accounting
+description: Manage accounts, account groups, vouchers, and TDS.
+icon: landmark
+category: finance
+realms:
+  - company
+component_name: null
+bundle_url: modules/accounting/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - account_
+  - bank_
+  - voucher_
+  - tds_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-accounting-accounts
+    display_name: "Accounts"
+    component_name: TenantAccountingAccounts
+    icon: landmark
+    realms:
+      - tenant
+    permission: "account:view"
+    sort_order: 100
+  - key: tenant-accounting-account-groups
+    display_name: "Account Groups"
+    component_name: TenantAccountingAccountGroups
+    icon: landmark
+    realms:
+      - tenant
+    permission: "account_group:view"
+    sort_order: 101
+  - key: tenant-accounting-vouchers
+    display_name: "Vouchers"
+    component_name: TenantAccountingVouchers
+    icon: landmark
+    realms:
+      - company
+    permission: "voucher:view"
+    sort_order: 102
+  - key: tenant-accounting-voucher-types
+    display_name: "Voucher Types"
+    component_name: TenantAccountingVoucherTypes
+    icon: landmark
+    realms:
+      - company
+    permission: "voucher_type:view"
+    sort_order: 103

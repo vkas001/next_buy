@@ -1,0 +1,89 @@
+key: website
+name: Website
+realms:
+  - company
+component_name: null
+version: 1.0.0
+is_system: false
+install_scope: company
+has_company_migrations: true
+has_tenant_migrations: false
+has_central_migrations: false
+multi_instance: false
+required_features: []
+table_prefixes:
+  - website_
+
+apps:
+  - key: tenant-website-dashboard
+    display_name: "Website"
+    component_name: WebsiteDashboard
+    icon: globe
+    realms:
+      - company
+    permission: "website_post:view"
+    sort_order: 36
+    is_system: false
+  - key: tenant-website-posts
+    display_name: "Posts"
+    component_name: WebsitePosts
+    icon: file-text
+    realms:
+      - company
+    permission: "website_post:view"
+    sort_order: 37
+    is_system: false
+  - key: tenant-website-projects
+    display_name: "Projects"
+    component_name: WebsiteProjects
+    icon: folder-kanban
+    realms:
+      - company
+    permission: "website_project:view"
+    sort_order: 38
+    is_system: false
+  - key: tenant-website-categories
+    display_name: "Categories"
+    component_name: WebsiteCategories
+    icon: folder-tree
+    realms:
+      - company
+    permission: "website_category:view"
+    sort_order: 39
+    is_system: false
+  - key: tenant-website-tags
+    display_name: "Tags"
+    component_name: WebsiteTags
+    icon: tags
+    realms:
+      - company
+    permission: "website_tag:view"
+    sort_order: 40
+    is_system: false
+  - key: tenant-website-testimonials
+    display_name: "Testimonials"
+    component_name: WebsiteTestimonials
+    icon: quote
+    realms:
+      - company
+    permission: "website_testimonial:view"
+    sort_order: 41
+    is_system: false
+  - key: tenant-website-contact-submissions
+    display_name: "Contact Submissions"
+    component_name: WebsiteContactSubmissions
+    icon: inbox
+    realms:
+      - company
+    permission: "website_contact_submission:view"
+    sort_order: 42
+    is_system: false
+  - key: tenant-website-admin
+    display_name: "Website Settings"
+    component_name: WebsiteAdmin
+    icon: globe
+    realms:
+      - company
+    permission: "website_settings:view"
+    sort_order: 43
+    is_system: false

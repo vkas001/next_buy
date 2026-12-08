@@ -1,0 +1,18 @@
+permissions:
+  - bar_table:view
+  - bar_table:create
+  - bar_table:edit
+  - bar_table:delete
+  - bar_tab:view
+  - bar_tab:create
+  - bar_tab:edit
+  - bar_tab:delete
+  - bar_tab:close
+  - bar_order:view
+  - bar_order:create
+  - bar_order:edit
+  - bar_order:delete
+  - bar_order:complete
+  - bar_order_line:view
+  - bar_order_line:create
+  - bar_order_line:delete

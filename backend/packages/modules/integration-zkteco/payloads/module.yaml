@@ -1,0 +1,23 @@
+key: integration-zkteco
+name: ZKTeco Devices
+description: "ZKTeco PUSH (iclock) attendance-device provider - handshake, attendance/user/biometric upload, device commands and remote enrolment."
+icon: database
+realms:
+  - company
+component_name: null
+bundle_url: null
+integrity: null
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features:
+  - integration:devices
+  - integration:zkteco
+install_scope: company
+table_prefixes:
+  - zkteco_
+has_central_migrations: true
+has_tenant_migrations: false
+has_company_migrations: false
+multi_instance: false

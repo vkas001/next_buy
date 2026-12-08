@@ -1,0 +1,27 @@
+{
+    "name": "ibiz/gift-cards-module",
+    "description": "Gift cards & store credit module for iBIZ v2 (serialized cards, append-only movement ledger, liability postings).",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "ibiz/contracts": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ibiz\\Modules\\GiftCards\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ibiz\\Modules\\GiftCards\\GiftCardsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

@@ -1,0 +1,58 @@
+key: tax
+name: Tax
+description: Tax module for iBIZ v2.
+icon: package
+category: finance
+realms:
+  - company
+component_name: null
+bundle_url: modules/tax/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: true
+required_features: []
+install_scope: company
+table_prefixes:
+  - tax_
+  - local_tax_
+  - tds_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-tax-rate-changes
+    display_name: "Tax Rate Changes"
+    component_name: TenantTaxRateChanges
+    icon: package
+    realms:
+      - company
+    permission: "tax_rate_change:view"
+    sort_order: 121
+  - key: tenant-tax-local-taxes
+    display_name: "Local Taxes"
+    component_name: TenantTaxLocalTaxes
+    icon: package
+    realms:
+      - company
+    permission: "local_tax:view"
+    sort_order: 122
+  - key: tenant-tax-tds-categories
+    display_name: "TDS Categories"
+    component_name: TenantTaxTdsCategories
+    icon: package
+    realms:
+      - company
+    permission: "tds_category:view"
+    sort_order: 123
+  - key: tenant-tax-tds-entries
+    display_name: "TDS Entries"
+    component_name: TenantTaxTdsEntries
+    icon: package
+    realms:
+      - company
+    permission: "tds_entry:view"
+    sort_order: 124

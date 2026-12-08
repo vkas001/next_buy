@@ -1,0 +1,35 @@
+key: learning
+name: Learning & Development
+description: Staff learning & development (courses, enrollments, skill matrix, certifications and assessments).
+icon: graduation-cap
+category: learning
+realms:
+  - company
+component_name: null
+bundle_url: modules/learning/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - hrm
+suggests: []
+install_scope: company
+table_prefixes:
+  - learn_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-learning
+    display_name: "Learning"
+    component_name: TenantLearning
+    icon: graduation-cap
+    realms:
+      - company
+    permission: "learning:course:view"
+    sort_order: 159

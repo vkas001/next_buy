@@ -1,0 +1,24 @@
+permissions:
+  - wh_location:view
+  - wh_location:create
+  - wh_location:edit
+  - wh_location:delete
+  - wh_putaway:view
+  - wh_putaway:create
+  - wh_putaway:edit
+  - wh_putaway:delete
+  - wh_wave:view
+  - wh_wave:create
+  - wh_wave:release
+  - wh_wave:complete
+  - wh_crossdock:view
+  - wh_crossdock:create
+  - wh_crossdock:complete
+  - wh_count:view
+  - wh_count:create
+  - wh_count:count
+  - wh_count:approve
+  - wh_reason:view
+  - wh_reason:create
+  - wh_reason:edit
+  - wh_reason:delete

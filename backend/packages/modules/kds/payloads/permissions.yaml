@@ -1,0 +1,3 @@
+permissions:
+  - kds:view
+  - kds:manage

@@ -1,0 +1,49 @@
+key: integrations
+name: Integrations
+description: "Device & attendance integration framework — DB-driven providers, per-company device registry, signed ingest, commands and biometrics."
+icon: database
+realms:
+  - central
+  - company
+component_name: null
+bundle_url: modules/integrations/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features:
+  - integration:devices
+install_scope: company
+table_prefixes:
+  - integration_
+has_central_migrations: true
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: company-integrations-devices
+    display_name: "Devices"
+    component_name: IntegrationsDevices
+    icon: database
+    realms:
+      - company
+    permission: "integration:device:view"
+    sort_order: 142
+  - key: company-integrations-device-models
+    display_name: "Device Models"
+    component_name: IntegrationsDeviceModels
+    icon: layers
+    realms:
+      - company
+    permission: "integration:device:view"
+    sort_order: 143
+  - key: company-integrations-logs
+    display_name: "Integration Logs"
+    component_name: IntegrationsLogs
+    icon: activity
+    realms:
+      - company
+    permission: "integration:log:view"
+    sort_order: 144

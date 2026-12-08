@@ -1,0 +1,35 @@
+key: recruitment
+name: Recruitment
+description: Applicant tracking system (job requisitions, postings, applicants, interviews and offers).
+icon: user-round-search
+category: recruitment
+realms:
+  - company
+component_name: null
+bundle_url: modules/recruitment/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - hrm
+suggests: []
+install_scope: company
+table_prefixes:
+  - rec_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-recruitment
+    display_name: "Recruitment"
+    component_name: TenantRecruitment
+    icon: user-round-search
+    realms:
+      - company
+    permission: "recruitment:applicant:view"
+    sort_order: 160

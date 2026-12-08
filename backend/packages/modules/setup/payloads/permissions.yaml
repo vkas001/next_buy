@@ -1,0 +1,22 @@
+permissions:
+  - company:view
+  - company:create
+  - company:update
+  - company:delete
+  - users:view
+  - users:create
+  - users:update
+  - users:delete
+  - branch:view
+  - branch:create
+  - branch:update
+  - branch:delete
+  - fiscal_year:view
+  - fiscal_year:create
+  - fiscal_year:update
+  - fiscal_year:delete
+  - tax_setting:view
+  - tax_setting:edit
+  - document_number_sequence:view
+  - document_number_sequence:manage
+

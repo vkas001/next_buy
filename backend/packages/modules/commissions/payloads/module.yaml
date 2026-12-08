@@ -1,0 +1,36 @@
+key: commissions
+name: Commissions
+description: Staff sales commissions — effective-dated rules per employee/role/item category, commission entries projected from posted sales, and per-seller metrics.
+icon: percent
+category: sales
+realms:
+  - company
+component_name: null
+bundle_url: modules/commissions/1.0.0/bundle.js
+integrity: sha384-PLACEHOLDER
+version: 1.0.0
+min_kernel_version: 2.0.0
+min_app_version: 2.0.0
+is_system: false
+required_features: []
+requires:
+  - sales
+  - hrm
+suggests: []
+install_scope: company
+table_prefixes:
+  - commission_
+has_central_migrations: false
+has_tenant_migrations: false
+has_company_migrations: true
+multi_instance: false
+
+apps:
+  - key: tenant-commissions
+    display_name: "Commissions"
+    component_name: TenantCommissions
+    icon: percent
+    realms:
+      - company
+    permission: "commission:view"
+    sort_order: 156
